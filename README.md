@@ -4,7 +4,7 @@ An interactive Python-based country guessing game exploring countries across the
 ## Features
 - Interactive country guessing
 - User input and feedback
-- Multiple (upto 5) rounds of gameplay
+- Multiple rounds of gameplay
 
 ## Technologies Used
 - Python
